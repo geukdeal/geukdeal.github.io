@@ -34,7 +34,7 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 - [x] 아이폰 18 프로맥스 싸게 사는법 (_posts/2026-11-25-iphone-18-pro-max-cheap.md)
 - [x] 아이폰 듀오 싸게 사는법 (_posts/2026-11-26-iphone-duo-cheap.md)
 - [x] 아이폰 듀오 성지 (_posts/2026-11-27-iphone-duo-seongji.md)
-- [ ] 갤럭시 Z 폴드8 싸게 사는법 (11-23 추가)
+- [x] 갤럭시 Z 폴드8 싸게 사는법 (_posts/2026-11-29-galaxy-z-fold8-cheap.md)
 - [x] 휴대폰 위약금 계산 (_posts/2026-11-17-phone-penalty-calc.md)
 - [x] 아이폰 17 프로 성지 (_posts/2026-11-18-iphone-17-pro-seongji.md)
 - [x] 할부원금 뜻 (_posts/2026-11-19-installment-principal-meaning.md)
