@@ -9,7 +9,7 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 - [x] 자급제폰 개통 방법 (_posts/2026-11-28-unlocked-phone-activation.md)
 - [x] 유심 기변 방법 (_posts/2026-11-30-usim-device-swap.md)
 - [x] 번호이동 방법 (_posts/2026-12-02-number-portability-howto.md)
-- [ ] 아이폰에서 갤럭시 데이터 옮기기
+- [x] 아이폰에서 갤럭시 데이터 옮기기 (_posts/2026-12-04-iphone-to-galaxy-data-transfer.md)
 - [ ] 휴대폰 명의변경 방법
 - [ ] 선택약정 재약정 방법
 - [ ] 중고폰 팔기 전 초기화
