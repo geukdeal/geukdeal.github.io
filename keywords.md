@@ -30,6 +30,8 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 2026-11-17 조사에서 네이버 AI 브리핑이 열린 키워드.
 새 기종이 나오면 "기종명 성지", "기종명 싸게 사는법"을 check_aib.py로 확인해 열려 있으면 이 목록 위쪽에 추가한다.
 
+- [ ] 갤럭시 퀀텀7 싸게 사는법
+- [ ] 갤럭시 A17 싸게 사는법
 - [x] 갤럭시 S26 FE 싸게 사는법 (_posts/2026-12-01-galaxy-s26-fe-cheap.md)
 - [x] 갤럭시 S26 FE 성지 (_posts/2026-12-03-galaxy-s26-fe-seongji.md)
 - [x] 아이폰 17e 싸게 사는법 (_posts/2026-12-05-iphone-17e-cheap.md)
@@ -46,7 +48,7 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 - [x] 갤럭시 S26 울트라 성지 (_posts/2026-11-21-galaxy-s26-ultra-seongji.md)
 - [x] 부가서비스 해지 (_posts/2026-11-22-cancel-addon-services.md)
 - [x] 아이폰 18 프로 싸게 사는법 (_posts/2026-11-23-iphone-18-pro-cheap.md)
-- [ ] 핸드폰 바꾸는 시기
+- [x] 핸드폰 바꾸는 시기 (_posts/2026-12-07-phone-replacement-timing.md)
 - [ ] 갤럭시 Z 폴드8 성지
 - [ ] 자급제폰 장단점
 - [ ] 아이폰 17e 성지
