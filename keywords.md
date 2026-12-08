@@ -11,7 +11,7 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 - [x] 번호이동 방법 (_posts/2026-12-02-number-portability-howto.md)
 - [x] 아이폰에서 갤럭시 데이터 옮기기 (_posts/2026-12-04-iphone-to-galaxy-data-transfer.md)
 - [x] 휴대폰 명의변경 방법 (_posts/2026-12-06-phone-name-transfer.md)
-- [ ] 선택약정 재약정 방법
+- [x] 선택약정 재약정 방법 (_posts/2026-12-08-selective-discount-recontract.md)
 - [ ] 중고폰 팔기 전 초기화
 - [ ] 공인인증서 휴대폰 옮기기
 - [ ] 듀얼심 설정 방법
