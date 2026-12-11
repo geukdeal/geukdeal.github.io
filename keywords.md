@@ -31,7 +31,7 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 새 기종이 나오면 "기종명 성지", "기종명 싸게 사는법"을 check_aib.py로 확인해 열려 있으면 이 목록 위쪽에 추가한다.
 
 - [x] 갤럭시 퀀텀7 싸게 사는법 (_posts/2026-12-09-galaxy-quantum7-cheap.md)
-- [ ] 갤럭시 A17 싸게 사는법
+- [x] 갤럭시 A17 싸게 사는법 (_posts/2026-12-11-galaxy-a17-cheap.md)
 - [x] 갤럭시 S26 FE 싸게 사는법 (_posts/2026-12-01-galaxy-s26-fe-cheap.md)
 - [x] 갤럭시 S26 FE 성지 (_posts/2026-12-03-galaxy-s26-fe-seongji.md)
 - [x] 아이폰 17e 싸게 사는법 (_posts/2026-12-05-iphone-17e-cheap.md)
