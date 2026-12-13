@@ -49,7 +49,7 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 - [x] 부가서비스 해지 (_posts/2026-11-22-cancel-addon-services.md)
 - [x] 아이폰 18 프로 싸게 사는법 (_posts/2026-11-23-iphone-18-pro-cheap.md)
 - [x] 핸드폰 바꾸는 시기 (_posts/2026-12-07-phone-replacement-timing.md)
-- [ ] 갤럭시 Z 폴드8 성지
+- [x] 갤럭시 Z 폴드8 성지 (_posts/2026-12-13-galaxy-z-fold8-seongji.md)
 - [ ] 자급제폰 장단점
 - [ ] 아이폰 17e 성지
 - [ ] 성지 시세표 보는법
