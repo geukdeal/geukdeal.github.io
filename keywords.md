@@ -14,7 +14,7 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 - [x] 선택약정 재약정 방법 (_posts/2026-12-08-selective-discount-recontract.md)
 - [x] 중고폰 팔기 전 초기화 (_posts/2026-12-10-used-phone-reset-before-selling.md)
 - [x] 공인인증서 휴대폰 옮기기 (_posts/2026-12-12-certificate-move-to-phone.md)
-- [ ] 듀얼심 설정 방법
+- [x] 듀얼심 설정 방법 (_posts/2026-12-14-dual-sim-setup.md)
 - [ ] 데이터 쉐어링 방법
 - [ ] 휴대폰 보험 가입 기간
 - [ ] 유심 잠금 해제
@@ -30,6 +30,9 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 2026-11-17 조사에서 네이버 AI 브리핑이 열린 키워드.
 새 기종이 나오면 "기종명 성지", "기종명 싸게 사는법"을 check_aib.py로 확인해 열려 있으면 이 목록 위쪽에 추가한다.
 
+- [ ] 갤럭시 Z 트라이폴드 싸게 사는법
+- [ ] 갤럭시 퀀텀7 성지
+- [ ] 갤럭시 S26 엣지 싸게 사는법
 - [x] 갤럭시 퀀텀7 싸게 사는법 (_posts/2026-12-09-galaxy-quantum7-cheap.md)
 - [x] 갤럭시 A17 싸게 사는법 (_posts/2026-12-11-galaxy-a17-cheap.md)
 - [x] 갤럭시 S26 FE 싸게 사는법 (_posts/2026-12-01-galaxy-s26-fe-cheap.md)
