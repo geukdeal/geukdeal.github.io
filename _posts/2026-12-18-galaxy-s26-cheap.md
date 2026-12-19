@@ -111,6 +111,7 @@ faq:
 
 ## 함께 보면 좋은 글
 
+- [갤럭시S26 가격 싼 곳, 고르는 기준 3가지와 확인 순서](https://geukdeal.github.io/2026/12/galaxy-s26-cheap-place/)
 - [갤럭시S26 FE 싸게 사는법, 요금이 기기값보다 큰 104만5천원 폰의 24개월 총액 계산](https://geukdeal.github.io/2026/12/galaxy-s26-fe-cheap/)
 - [갤럭시 S26 울트라 성지, 10월 출고가 인상 이후 재고·번호이동·기기변경 견적을 계산으로 고르는 법](https://geukdeal.github.io/2026/11/galaxy-s26-ultra-seongji/)
 
