@@ -33,6 +33,7 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 - [ ] 갤럭시 A37 싸게 사는법
 - [ ] 갤럭시 A37 성지
 - [ ] 아이폰 에어 성지
+- [x] 공시지원금 선택약정 차이 (질문형) (_posts/2026-12-23-subsidy-vs-selective-discount.md)
 - [x] 번호이동 기기변경 차이 (질문형) (_posts/2026-12-22-port-vs-device-change.md)
 - [x] 가성비 폰 추천 (브리핑 없음 12-21, 질문형) (_posts/2026-12-21-budget-phone-recommendation.md)
 - [x] 휴대폰 싸게 사는 법 (질문형) (_posts/2026-12-20-phone-buy-cheap-order.md)
