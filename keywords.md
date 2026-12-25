@@ -30,6 +30,7 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 2026-11-17 조사에서 네이버 AI 브리핑이 열린 키워드.
 새 기종이 나오면 "기종명 성지", "기종명 싸게 사는법"을 check_aib.py로 확인해 열려 있으면 이 목록 위쪽에 추가한다.
 
+- [x] 대학생 갤럭시 추천 (질문형) (_posts/2026-12-25-college-student-galaxy-recommendation.md)
 - [x] 휴대폰 계약서 확인 (질문형 7번 '휴대폰 성지 사기 안 당하는 법'은 브리핑 없음 12-24) (_posts/2026-12-24-phone-contract-check.md)
 - [ ] 갤럭시 A37 싸게 사는법
 - [ ] 갤럭시 A37 성지
@@ -55,7 +56,7 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 - [x] 휴대폰 위약금 계산 (_posts/2026-11-17-phone-penalty-calc.md)
 - [x] 아이폰 17 프로 성지 (_posts/2026-11-18-iphone-17-pro-seongji.md)
 - [x] 할부원금 뜻 (_posts/2026-11-19-installment-principal-meaning.md)
-- [x] 갤럭시 Z 플립8 싸게 사는법 (_posts/2026-11-20-galaxy-z-flip8-cheap.md)
+- [x] 갤럭시 Z 플립8 싸게 사는법 (질문형 고쳐 쓰기 12-25) (_posts/2026-11-20-galaxy-z-flip8-cheap.md)
 - [ ] 현완 뜻 (브리핑 없음 11-21: 브리핑이 "현아" 인명·역사 용어로 교정돼 휴대폰 의미 아님)
 - [x] 갤럭시 S26 울트라 성지 (_posts/2026-11-21-galaxy-s26-ultra-seongji.md)
 - [x] 부가서비스 해지 (_posts/2026-11-22-cancel-addon-services.md)
