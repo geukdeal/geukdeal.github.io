@@ -17,7 +17,7 @@ GUIDE.md "두 가지 쓰기 방식"대로 노출형과 성장형을 하루씩 �
 - [x] 듀얼심 설정 방법 (_posts/2026-12-14-dual-sim-setup.md)
 - [x] 데이터 쉐어링 방법 (_posts/2026-12-16-data-sharing-howto.md)
 - [x] 휴대폰 보험 가입 기간 (브리핑 열림 12-30) (_posts/2026-12-30-phone-insurance-enroll-period.md)
-- [ ] 유심 잠금 해제
+- [x] 유심 잠금 해제 (브리핑 열림 01-01) (_posts/2027-01-01-usim-lock-unlock.md)
 - [ ] 갤럭시 스마트스위치 사용법
 - [ ] 해외 로밍 eSIM 사용법
 - [ ] 휴대폰 배터리 성능 확인
